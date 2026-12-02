@@ -4,3 +4,18 @@
 .project-cover:after,.detail-cover:after{pointer-events:none}
 .project-cover>.cover-label{z-index:2}
 
+/* Keep the photo layer visible on Vercel even when the decorative mockup layer is rendered. */
+.hero-visual{
+  background-image:url('/assets/hero-portrait.png') !important;
+  background-repeat:no-repeat !important;
+  background-position:center !important;
+  background-size:cover !important;
+}
+.hero-visual:after{z-index:1}
+.hero-visual .visual-grid{z-index:2;background:rgba(20,24,30,.12);}
+.hero-visual .visual-grid>div{background:rgba(20,24,30,.22);}
+
+.project-cover.cover-blue{background-image:url('/assets/orbit-finance.png') !important}
+.project-cover.cover-dark{background-image:url('/assets/luma-health.png') !important}
+.project-cover.cover-sand{background-image:url('/assets/morrow-studio.png') !important}
+
