@@ -1,4 +1,5 @@
 (function(){
+  const apiBaseUrl=(window.PORTFOLIO_API_URL||'').replace(/\/$/,'');
   async function submitContact(event){
     const form=event.target;
     if(!form||form.id!=='contactForm')return;
@@ -10,7 +11,7 @@
     button.disabled=true;button.textContent='Sending…';success?.classList.remove('show');error.classList.remove('show');
     const payload={name:form.querySelector('#name')?.value.trim(),email:form.querySelector('#email')?.value.trim(),project:form.querySelector('#project')?.value.trim(),message:form.querySelector('#message')?.value.trim()};
     try{
-      const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const response=await fetch(`${apiBaseUrl}/api/contact`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
       const result=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(result.error||'Unable to send your message.');
       if(success){success.textContent='Thank you for reaching out. I’ll get back to you shortly.';success.classList.add('show')}
@@ -20,3 +21,4 @@
   }
   document.addEventListener('submit',submitContact,true);
 })();
+
