@@ -1,0 +1,6 @@
+/* Keep the showcase image layer independent from decorative mockup overlays. */
+.project-cover,.detail-cover{background-repeat:no-repeat;background-position:center;background-size:cover;background-color:transparent}
+.project-cover>.cover-ui,.detail-cover>.cover-ui{display:none!important}
+.project-cover:after,.detail-cover:after{pointer-events:none}
+.project-cover>.cover-label{z-index:2}
+
