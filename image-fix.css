@@ -18,4 +18,8 @@
 .project-cover.cover-blue{background-image:url('/assets/orbit-finance.png') !important}
 .project-cover.cover-dark{background-image:url('/assets/luma-health.png') !important}
 .project-cover.cover-sand{background-image:url('/assets/morrow-studio.png') !important}
+.project-grid .project-card:nth-child(1) .project-cover,
+.project-grid .project-card:nth-child(4) .project-cover{background-image:url('/assets/orbit-finance.png') !important}
+.project-grid .project-card:nth-child(2) .project-cover{background-image:url('/assets/luma-health.png') !important}
+.project-grid .project-card:nth-child(3) .project-cover{background-image:url('/assets/morrow-studio.png') !important}
 
