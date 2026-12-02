@@ -12,8 +12,8 @@
   background-size:cover !important;
 }
 .hero-visual:after{z-index:1}
-.hero-visual .visual-grid{z-index:2;background:rgba(20,24,30,.12);}
-.hero-visual .visual-grid>div{background:rgba(20,24,30,.22);}
+.hero-visual .visual-grid{z-index:2;background:transparent !important;}
+.hero-visual .visual-grid>div{background:rgba(20,24,30,.16) !important;backdrop-filter:blur(2px);}
 
 .project-cover.cover-blue{background-image:url('/assets/orbit-finance.png') !important}
 .project-cover.cover-dark{background-image:url('/assets/luma-health.png') !important}
