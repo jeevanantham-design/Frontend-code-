@@ -1,0 +1,6 @@
+.stacked-work-grid{display:block!important;position:relative;padding-bottom:8vh}
+.stacked-work-card{position:sticky;top:calc(88px + (var(--stack-index, 0) * 18px));display:block;max-width:920px;margin:0 auto 34px;transform-origin:center top;will-change:transform;background:var(--paper);border-radius:var(--radius);padding-bottom:2px}
+.stacked-work-card .project-cover{margin-bottom:18px}
+.stacked-work-card:nth-child(2){z-index:2}.stacked-work-card:nth-child(3){z-index:3}.stacked-work-card:nth-child(4){z-index:4}
+@media(max-width:800px){.stacked-work-grid{display:grid!important;padding-bottom:0}.stacked-work-card{position:relative;top:auto;margin:0;transform:none!important;will-change:auto}}
+
