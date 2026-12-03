@@ -9,9 +9,9 @@
     let error=document.getElementById('formError');
     if(!error){error=document.createElement('div');error.id='formError';error.className='form-success';error.setAttribute('role','alert');form.append(error)}
     button.disabled=true;button.textContent='Sending…';success?.classList.remove('show');error.classList.remove('show');
-    const payload={name:form.querySelector('#name')?.value.trim(),email:form.querySelector('#email')?.value.trim(),project:form.querySelector('#project')?.value.trim(),message:form.querySelector('#message')?.value.trim()};
+    const payload={name:form.querySelector('#name')?.value.trim(),email:form.querySelector('#email')?.value.trim(),company_or_project_type:form.querySelector('#project')?.value.trim(),message:form.querySelector('#message')?.value.trim()};
     try{
-      const response=await fetch(`${apiBaseUrl}/api/contact`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const response=await fetch(`${apiBaseUrl}/api/contacts`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
       const result=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(result.error||'Unable to send your message.');
       if(success){success.textContent='Thank you for reaching out. I’ll get back to you shortly.';success.classList.add('show')}
