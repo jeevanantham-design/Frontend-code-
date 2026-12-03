@@ -60,6 +60,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
+/* Selected work: a restrained step-stack reveal adapted to the vanilla portfolio shell. */
+.selected-work-section .project-grid{perspective:1200px}
+.selected-work-section .work-step-card{opacity:0;transform:translate3d(0,var(--work-rise,24px),0) rotateZ(var(--work-tilt,1.2deg)) scale(var(--work-scale,.965));transform-origin:50% 0;transition:opacity .55s ease,transform .7s cubic-bezier(.22,.8,.25,1),box-shadow .35s ease;will-change:opacity,transform}
+.selected-work-section .work-step-card.work-step-visible{opacity:1}
+.selected-work-section .work-step-card:nth-child(2){transition-delay:40ms}
+.selected-work-section .work-step-card:nth-child(3){transition-delay:80ms}
+.selected-work-section .work-step-card:nth-child(4){transition-delay:120ms}
+.selected-work-section .work-step-card:hover{transform:translate3d(0,-6px,0) rotateZ(0deg) scale(1.01);z-index:2}
+@media(max-width:800px){.selected-work-section .work-step-card{transform:translate3d(0,var(--work-rise,18px),0) rotateZ(0deg) scale(var(--work-scale,.98))}.selected-work-section .work-step-card:hover{transform:translate3d(0,-4px,0) scale(1.01)}}
+
 /* About page: editorial profile rail + long-form reading column */
 .about-page{padding-bottom:40px}
 .about-editorial{display:grid;grid-template-columns:minmax(250px,290px) minmax(0,1fr);gap:clamp(48px,8vw,120px);padding:0 0 112px;align-items:start}
@@ -109,3 +119,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .closing-secondary{font-size:12px;color:#c7c7c3;white-space:nowrap}.closing-secondary:hover{color:#fff}.closing-secondary span{color:#94aaff;font-size:16px}
 @media(max-width:980px){.about-editorial{grid-template-columns:230px minmax(0,1fr);gap:42px}.about-profile-card{padding:22px}.profile-name{font-size:29px}.about-closing-cta{display:block}.closing-actions{margin-top:25px}}
 @media(max-width:800px){.about-editorial{display:block;padding-bottom:72px}.about-profile-card{position:relative;top:auto;margin-bottom:55px}.about-label{margin-bottom:26px}.about-intro{padding-bottom:58px}.about-intro h1{font-size:56px}.about-intro p{font-size:18px}.about-content>h3{margin-top:56px}.interest-grid{grid-template-columns:1fr}.interest-card{min-height:0}.about-closing-cta{margin-bottom:70px;padding:42px 24px}.about-closing-cta h2{font-size:35px}.closing-actions{display:flex;flex-wrap:wrap;gap:14px}.about-page .site-footer{padding-top:0}}
+
