@@ -10,6 +10,7 @@
     section.classList.add('selected-work-section');
     const cards=[...section.querySelectorAll('.project-card')];
     cards.forEach((card,index)=>{
+      card.classList.remove('reveal','reveal-delay');
       card.classList.add('work-step-card');
       card.style.setProperty('--work-index',index);
       card.style.setProperty('--work-total',cards.length);
@@ -27,9 +28,9 @@
       const eased=reveal*reveal*(3-2*reveal);
       card.classList.toggle('work-step-visible',reveal>.02);
       card.style.setProperty('--work-reveal',eased.toFixed(3));
-      card.style.setProperty('--work-rise',`${((1-eased)*24).toFixed(1)}px`);
-      card.style.setProperty('--work-tilt',`${((1-eased)*(index%2?-1.2:1.2)).toFixed(2)}deg`);
-      card.style.setProperty('--work-scale',(0.965+eased*.035).toFixed(3));
+      card.style.setProperty('--work-rise',`${((1-eased)*80).toFixed(1)}px`);
+      card.style.setProperty('--work-tilt',`${((1-eased)*(index%2?-5:5)).toFixed(2)}deg`);
+      card.style.setProperty('--work-scale',(0.92+eased*.08).toFixed(3));
     });
   }
 
