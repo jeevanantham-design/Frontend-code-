@@ -1,5 +1,6 @@
 (function(){
-  const apiBaseUrl=(window.PORTFOLIO_API_URL||'').replace(/\/$/,'');
+  const configuredApiUrl=(window.PORTFOLIO_API_URL||'').trim();
+  const apiBaseUrl=(configuredApiUrl||((location.hostname!=='localhost'&&location.hostname!=='127.0.0.1')?'https://backend-production-77e4d2b6.up.railway.app':'')).replace(/\/$/,'');
   async function submitContact(event){
     const form=event.target;
     if(!form||form.id!=='contactForm')return;
