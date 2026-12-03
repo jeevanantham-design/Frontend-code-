@@ -62,13 +62,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 
 /* Selected work: a restrained step-stack reveal adapted to the vanilla portfolio shell. */
 .selected-work-section .project-grid{perspective:1200px}
-.selected-work-section .work-step-card{opacity:0;transform:translate3d(0,var(--work-rise,24px),0) rotateZ(var(--work-tilt,1.2deg)) scale(var(--work-scale,.965));transform-origin:50% 0;transition:opacity .55s ease,transform .7s cubic-bezier(.22,.8,.25,1),box-shadow .35s ease;will-change:opacity,transform}
+.selected-work-section .work-step-card{opacity:0;transform:translate3d(0,var(--work-rise,80px),0) rotateZ(var(--work-tilt,5deg)) scale(var(--work-scale,.92));transform-origin:50% 0;transition:opacity .45s ease,transform .9s cubic-bezier(.22,.8,.25,1),box-shadow .35s ease;will-change:opacity,transform}
 .selected-work-section .work-step-card.work-step-visible{opacity:1}
 .selected-work-section .work-step-card:nth-child(2){transition-delay:40ms}
 .selected-work-section .work-step-card:nth-child(3){transition-delay:80ms}
 .selected-work-section .work-step-card:nth-child(4){transition-delay:120ms}
 .selected-work-section .work-step-card:hover{transform:translate3d(0,-6px,0) rotateZ(0deg) scale(1.01);z-index:2}
-@media(max-width:800px){.selected-work-section .work-step-card{transform:translate3d(0,var(--work-rise,18px),0) rotateZ(0deg) scale(var(--work-scale,.98))}.selected-work-section .work-step-card:hover{transform:translate3d(0,-4px,0) scale(1.01)}}
+@media(max-width:800px){.selected-work-section .work-step-card{transform:translate3d(0,var(--work-rise,54px),0) rotateZ(0deg) scale(var(--work-scale,.94))}.selected-work-section .work-step-card:hover{transform:translate3d(0,-4px,0) scale(1.01)}}
 
 /* About page: editorial profile rail + long-form reading column */
 .about-page{padding-bottom:40px}
