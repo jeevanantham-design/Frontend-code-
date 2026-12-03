@@ -8,7 +8,7 @@
       grid.classList.add('stacked-work-grid');
       const cards=[...grid.querySelectorAll('.project-card')];
       cards.forEach((card,index)=>{card.classList.add('stacked-work-card');card.style.setProperty('--stack-index',index)});
-      if(!window.gsap||!window.ScrollTrigger||window.matchMedia('(max-width: 800px)').matches)return;
+      if(!window.gsap||!window.ScrollTrigger)return;
       activeTriggers.forEach(trigger=>trigger.kill());activeTriggers=[];
       window.gsap.registerPlugin(window.ScrollTrigger);
       cards.forEach((card,index)=>{
