@@ -4,14 +4,23 @@
 .project-cover:after,.detail-cover:after{pointer-events:none}
 .project-cover>.cover-label{z-index:2}
 
-/* Keep the photo layer visible on Vercel even when the decorative mockup layer is rendered. */
+/* Use a real image layer so the photo paints consistently in production builds. */
 .hero-visual{
-  background-image:url('/assets/hero-portrait.png') !important;
-  background-repeat:no-repeat !important;
-  background-position:center !important;
-  background-size:cover !important;
+  isolation:isolate;
+  background:#20242b !important;
 }
-.hero-visual:after{z-index:1}
+.hero-visual .hero-portrait-image{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 34%;
+  pointer-events:none;
+}
+.hero-visual:after{z-index:1;pointer-events:none}
 .hero-visual .visual-grid{z-index:2;background:transparent !important;}
 .hero-visual .visual-grid>div{background:rgba(20,24,30,.16) !important;backdrop-filter:blur(2px);}
 
@@ -22,4 +31,3 @@
 .project-grid .project-card:nth-child(4) .project-cover{background-image:url('/assets/orbit-finance.png') !important}
 .project-grid .project-card:nth-child(2) .project-cover{background-image:url('/assets/luma-health.png') !important}
 .project-grid .project-card:nth-child(3) .project-cover{background-image:url('/assets/morrow-studio.png') !important}
-
