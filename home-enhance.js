@@ -1,6 +1,18 @@
 (function(){
+  function ensureHeroImage(){
+    if((location.hash.replace('#/','')||'')!=='')return;
+    const visual=document.querySelector('.hero-visual');
+    if(!visual||visual.querySelector('.hero-portrait-image'))return;
+    const image=document.createElement('img');
+    image.className='hero-portrait-image';
+    image.src='/assets/hero-portrait.png';
+    image.alt='A product designer working at a desk in a calm studio setting';
+    image.decoding='async';
+    visual.prepend(image);
+  }
   function refineHero(){
     if((location.hash.replace('#/','')||'')!=='')return;
+    ensureHeroImage();
     const hero=document.querySelector('.hero h1');
     if(hero)hero.textContent='Designing clear, confident digital products.';
   }
