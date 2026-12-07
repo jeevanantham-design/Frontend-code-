@@ -21,13 +21,13 @@
     side.className='about-profile-card';
     side.innerHTML='';
     side.append(el('span','about-label','Profile'));
-    side.append(el('h2','profile-name','Ari Mehta'));
-    side.append(el('p','profile-role','Product Designer'));
+    side.append(el('h2','profile-name','Jeevanantham V'));
+    side.append(el('p','profile-role','UI/UX Designer'));
     const meta=el('dl','profile-meta');
-    [['Location','Bengaluru, India'],['Experience','3+ years'],['Focus','Product design']].forEach(([term,value])=>{const wrap=el('div');wrap.append(el('dt','meta-label',term));wrap.append(el('dd','',value));meta.append(wrap)});
+    [['Location','Chennai, India'],['Experience','1+ years'],['Focus','UI/UX DESIGN']].forEach(([term,value])=>{const wrap=el('div');wrap.append(el('dt','meta-label',term));wrap.append(el('dd','',value));meta.append(wrap)});
     side.append(meta);
     const socials=el('div','profile-socials');
-    [['LinkedIn','https://www.linkedin.com'],['Dribbble','https://dribbble.com'],['Behance','https://www.behance.net'],['Email','mailto:hello@arimehta.design']].forEach(([label,href])=>{const a=el('a','profile-social',`${label}<span>↗</span>`);a.href=href;a.target=href.startsWith('http')?'_blank':'';socials.append(a)});
+    [['LinkedIn','https://www.linkedin.com/in/jeevanantham-v-/'],['Dribbble','https://dribbble.com/jeevanantham-jeevanantham-vina'],['Behance','https://www.behance.net/jeevanajeevana6/editor'],['Email','mailto:jeeva2152007@gmail.com']].forEach(([label,href])=>{const a=el('a','profile-social',`${label}<span>↗</span>`);a.href=href;a.target=href.startsWith('http')?'_blank':'';a.rel=href.startsWith('http')?'noreferrer':'';socials.append(a)});
     side.append(socials);
     const cta=el('a','button-primary profile-cta','Let’s connect ↗');cta.href='#/contact';side.append(cta);
     content.classList.add('about-content');
