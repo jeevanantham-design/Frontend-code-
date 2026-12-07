@@ -1,4 +1,9 @@
 (function(){
+  function removeStrayNewline(){
+    document.body.childNodes.forEach(node=>{
+      if(node.nodeType===Node.TEXT_NODE && node.nodeValue.replace(/\s/g,'')==='\\n')node.remove();
+    });
+  }
   function ensureHeroImage(){
     if((location.hash.replace('#/','')||'')!=='')return;
     const visual=document.querySelector('.hero-visual');
@@ -11,11 +16,12 @@
     visual.prepend(image);
   }
   function refineHero(){
+    removeStrayNewline();
     if((location.hash.replace('#/','')||'')!=='')return;
     ensureHeroImage();
     const hero=document.querySelector('.hero h1');
     if(hero)hero.textContent='Designing clear, confident digital products.';
   }
-  window.addEventListener('hashchange',()=>setTimeout(refineHero,0));
+  window.addEventListener('hashchange',()=>setTimeout(()=>{removeStrayNewline();refineHero();},0));
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refineHero);else refineHero();
 })();
