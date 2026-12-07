@@ -16,7 +16,7 @@
       card.target='_blank';
       card.rel='noreferrer';
       card.dataset.category='Web App';
-      card.innerHTML='<div class="project-cover cover-sand"><span class="cover-label mono">Web App</span><div class="cover-ui"></div></div><div class="project-info"><div><h3 class="project-title">Vinayagam Fresh Cart</h3><p class="project-desc">A fresh-cart shopping experience for everyday grocery needs.</p><div class="tags"><span class="tag">E-commerce</span><span class="tag">UI/UX Design</span></div></div><div class="project-meta mono">2025<br/>UI/UX Designer</div></div><div class="arrow-link">View live project <span>↗</span></div>';
+      card.innerHTML='<div class="project-cover cover-sand fresh-cart-cover"><img src="/assets/fresh-cart.jpg" alt="Fresh Cart grocery marketplace homepage" loading="lazy"/><span class="cover-label mono">Web App</span></div><div class="project-info"><div><h3 class="project-title">Fresh Cart</h3><p class="project-desc">A fresh-cart shopping experience for everyday grocery needs.</p><div class="tags"><span class="tag">E-commerce</span><span class="tag">UI/UX Design</span></div></div><div class="project-meta mono">2025<br/>UI/UX Designer</div></div><div class="arrow-link">View live project <span>↗</span></div>';
       grid.append(card);
     });
   }
