@@ -1,9 +1,9 @@
 (function(){
   const aboutData={
     experience:[
-      ['2023 — Present','Product Designer','Northstar Labs','Leading end-to-end design for B2B and consumer product surfaces.'],
-      ['2021 — 2023','UX Designer','Independent','Partnered with early-stage teams on research, flows, and launch-ready UI.'],
-      ['2018 — 2022','B.Des, Communication Design','Education','Built a foundation in visual systems, interaction, and editorial thinking.']
+      ['2024 — Present','Product Designer','Northstar Labs','Leading end-to-end design for B2B and consumer product surfaces.'],
+      ['2024 — 2025','UX Designer','Independent','Partnered with early-stage teams on research, flows, and launch-ready UI.'],
+      ['2024 — 2028','B.Tech, Information Technology','Education','Built a foundation in visual systems, interaction, and editorial thinking.']
     ],
     interests:[['Wayfinding','I collect good wayfinding.'],['City notes','I read about cities.'],['Useful critique','I believe the best critique is specific enough to be useful.']]
   };
