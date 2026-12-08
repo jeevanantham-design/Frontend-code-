@@ -8,6 +8,8 @@
 .hero-visual{
   isolation:isolate;
   background:#20242b !important;
+  min-height:0 !important;
+  aspect-ratio:1096 / 972;
 }
 .hero-visual .hero-portrait-image{
   position:absolute;
@@ -16,11 +18,17 @@
   display:block;
   width:100%;
   height:100%;
-  object-fit:contain;
+  object-fit:cover;
   object-position:center;
   background:#d8d3cf;
   pointer-events:none;
+  transform:scale(.94);
+  opacity:0;
+  animation:profile-pop .9s cubic-bezier(.22,1,.36,1) .08s forwards;
+  transition:transform .45s cubic-bezier(.22,1,.36,1);
 }
+.hero-visual:hover .hero-portrait-image{transform:scale(1.025)}
+@keyframes profile-pop{to{transform:scale(1);opacity:1}}
 .hero-visual:after{z-index:1;pointer-events:none}
 .hero-visual .visual-grid{z-index:2;background:transparent !important;}
 .hero-visual .visual-grid>div{background:rgba(20,24,30,.16) !important;backdrop-filter:blur(2px);}
