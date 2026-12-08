@@ -10,8 +10,8 @@
     if(!visual||visual.querySelector('.hero-portrait-image'))return;
     const image=document.createElement('img');
     image.className='hero-portrait-image';
-    image.src='/assets/hero-portrait.png';
-    image.alt='A product designer working at a desk in a calm studio setting';
+    image.src='/assets/profile.jpg';
+    image.alt='Jeevanantham V wearing a black blazer and white shirt';
     image.decoding='async';
     visual.prepend(image);
   }
@@ -25,3 +25,4 @@
   window.addEventListener('hashchange',()=>setTimeout(()=>{removeStrayNewline();refineHero();},0));
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refineHero);else refineHero();
 })();
+
